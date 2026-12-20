@@ -1,0 +1,7 @@
+# Internal/local preview and editor metadata
+.openai/
+dist/
+.vercel/
+.env*
+node_modules/
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "public",
+  "headers": [
+    {"source": "/film/film.m3u8", "headers": [{"key": "Content-Type", "value": "application/vnd.apple.mpegurl"}]},
+    {"source": "/film/:segment.m4s", "headers": [{"key": "Content-Type", "value": "video/iso.segment"}]}
+  ]
+}
