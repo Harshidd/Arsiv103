@@ -47,3 +47,5 @@ body.theater-open{overflow:hidden}
 .cinema-frame.theater-mode video{width:100%;height:100%;object-fit:contain}
 .theater-exit{position:absolute;top:14px;right:14px;z-index:10001;background:#241e19;color:#f4e8d5;padding:10px 14px}
 .theater-exit[hidden]{display:none}
+
+.film-bottom .film-credit{font-size:.78rem;color:#b6a799;line-height:1.6;margin:4px 0 0}.film-credit a{color:#dfb27d;text-decoration:underline;text-underline-offset:2px}
